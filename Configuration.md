@@ -23,20 +23,15 @@ Add the following to your configuration file inside the `platforms` array.
 - ⚠️ The `"platform": "NoIP"` line **must not** be changed
 - Each entry under `devices` is one No-IP hostname to keep updated with your current IP address.
 
-## Optional Settings
+## Advanced Settings (`options`)
 
 | Setting | Type | Default | Explanation |
 | --- | :---: | :---: | --- |
 | `refreshRate` | `number` | - | Indicates the number of seconds between polls of the No-IP service. |
-| `logging` | `string` | `` | Plugin Logging Setting |
+| `logging` | `string` | `` | None turns off all messages from this plugin. Standard shows normal activity, warnings and errors. Debug adds detailed messages, and is what to use when reporting a problem. Default behaves the same as Standard. |
 | `allowInvalidCharacters` | `boolean` | `false` | Allow invalid characters in the configDeviceName. This is not recommended. |
 | `autoRenewal` | `boolean` | `false` | Automatically renew free No-IP domains to prevent expiration (can be overridden per device) |
 | `renewalInterval` | `number` | `25` | Number of days between automatic renewal attempts (recommended: 25 days for free accounts) |
-
-## Matter Options (`options`)
-
-| Setting | Type | Default | Explanation |
-| --- | :---: | :---: | --- |
 | `preferMatter` | `boolean` | `true` | When true and Matter is available, register accessories using the Homebridge Matter API instead of HAP. |
 | `enableMatter` | `boolean` | `true` | Enable Homebridge Matter support (requires Homebridge v2.0 with Matter enabled). |
 
@@ -56,7 +51,7 @@ These sections are arrays: each entry is an object defining custom options for o
 | `hostname` | `string` | - | Hostname |
 | `firmware` | `string` | - | Firmware Override |
 | `refreshRate` | `number` | - | Indicates the number of seconds between polls of the No-IP service. |
-| `logging` | `string` | `` | Device Logging Override Setting |
+| `logging` | `string` | `` | Overrides the plugin logging level for this device only. None turns off all messages from this plugin. Standard shows normal activity, warnings and errors. Debug adds detailed messages, and is what to use when reporting a problem. Default behaves the same as Standard. |
 | `autoRenewal` | `boolean` | `false` | Automatically renew the free No-IP domain to prevent expiration |
 | `renewalInterval` | `number` | `25` | Number of days between automatic renewal attempts (recommended: 25 days for free accounts) |
 | `delete` | `boolean` | - | Delete Device |
