@@ -5,12 +5,19 @@ Here are some of the common problems you may experience with the plugin and how 
 If the plugin cannot start or log in:
 
 - Check your No-IP credentials and that the hostname exists in your No-IP account
-- The log usually contains the exact reason - enable debug mode (Homebridge UI → Settings → Log Settings → debug level) and restart for more detail
+- The log usually contains the exact reason. For more detail, set this plugin's **Plugin Logging Level** to **Debug**, or turn on **Homebridge Debug Mode** (Homebridge UI → Settings → Startup & Environment; a child bridge has its own Debug Mode in its child bridge settings), then restart
 
 ## Devices Not Appearing or Not Responding
 
 - Restart Homebridge after any configuration change
-- Check the device works in its own manufacturer app first - the plugin can only see what the account sees
+- Check the hostname is listed and active in your No-IP account
+
+## Common Log Messages
+
+- **"Invalid username password combination."** - check your No-IP username and password
+- **"Hostname supplied does not exist under specified account..."** - the hostname is not in that No-IP account. Check the spelling, and that you used the right account
+- **"Username is blocked due to abuse..."** - No-IP has blocked the account. Contact No-IP; the plugin stops sending updates
+- **"Not Able To Retreive IPv4 Address"** / **"... IPv6 Address"** - the service used to look up your public IP address did not answer. Try another **IP Provider** in the settings
 
 ## Getting More Help
 
