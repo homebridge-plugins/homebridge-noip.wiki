@@ -14,10 +14,12 @@ If the plugin cannot start or log in:
 
 ## Common Log Messages
 
-- **"Invalid username password combination."** - check your No-IP username and password
-- **"Hostname supplied does not exist under specified account..."** - the hostname is not in that No-IP account. Check the spelling, and that you used the right account
-- **"Username is blocked due to abuse..."** - No-IP has blocked the account. Contact No-IP; the plugin stops sending updates
+- **"Invalid username password combination."** or **"error: badauth"** - check your No-IP username and password
+- **"Hostname supplied does not exist under specified account..."** or **"error: nohost"** - the hostname is not in that No-IP account. Check the spelling, and that you used the right account
+- **"Username is blocked due to abuse..."** or **"error: abuse"** - No-IP has blocked the account. Contact No-IP
 - **"Not Able To Retreive IPv4 Address"** / **"... IPv6 Address"** - the service used to look up your public IP address did not answer. Try another **IP Provider** in the settings
+
+The short `error: ...` form is what v4.2.8 and earlier show. In Matter mode, these replies from No-IP only show in the debug log.
 
 ## Getting More Help
 
