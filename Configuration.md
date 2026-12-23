@@ -28,7 +28,7 @@ Add the following to your configuration file inside the `platforms` array.
 | Setting | Type | Default | Explanation |
 | --- | :---: | :---: | --- |
 | `refreshRate` | `number` | - | Indicates the number of seconds between polls of the No-IP service. |
-| `logging` | `string` | `` | None turns off all messages from this plugin. Standard shows normal activity, warnings and errors. Debug adds detailed messages, and is what to use when reporting a problem. Default behaves the same as Standard. |
+| `logging` | `string` | `default` | None turns off all messages from this plugin. Standard shows normal activity, warnings and errors. Debug adds detailed messages, and is what to use when reporting a problem. Default behaves the same as Standard, and also shows debug messages when Homebridge's own debug mode is on. |
 | `allowInvalidCharacters` | `boolean` | `false` | Allow invalid characters in the configDeviceName. This is not recommended. |
 | `autoRenewal` | `boolean` | `false` | Automatically renew free No-IP domains to prevent expiration (can be overridden per device) |
 | `renewalInterval` | `number` | `25` | Number of days between automatic renewal attempts (recommended: 25 days for free accounts) |
@@ -51,7 +51,7 @@ These sections are arrays: each entry is an object defining custom options for o
 | `hostname` | `string` | - | Hostname |
 | `firmware` | `string` | - | Firmware Override |
 | `refreshRate` | `number` | - | Indicates the number of seconds between polls of the No-IP service. |
-| `logging` | `string` | `` | Overrides the plugin logging level for this device only. None turns off all messages from this plugin. Standard shows normal activity, warnings and errors. Debug adds detailed messages, and is what to use when reporting a problem. Default behaves the same as Standard. |
+| `logging` | `string` | `default` | Overrides the plugin logging level for this device only. None turns off all messages from this plugin. Standard shows normal activity, warnings and errors. Debug adds detailed messages, and is what to use when reporting a problem. Default uses the plugin logging level. |
 | `autoRenewal` | `boolean` | `false` | Automatically renew the free No-IP domain to prevent expiration |
 | `renewalInterval` | `number` | `25` | Number of days between automatic renewal attempts (recommended: 25 days for free accounts) |
 | `delete` | `boolean` | - | Delete Device |
